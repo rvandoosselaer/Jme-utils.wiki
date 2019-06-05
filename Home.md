@@ -27,7 +27,7 @@ The JmeLauncher class takes care of a lot of things:
 - loads application settings from an `application.properties` file on the class path.
 
 ### Configuring the application
-When starting the application using the `JmeLauncher` class, the application will look for an `application.properties` file on the class path. A custom file can be specified by setting the `-Dapplication.configurationFile` JVM parameter when starting the application.
+When starting the application using the `JmeLauncher` class, the application will look for an `application.properties` file on the class path. A custom file can be specified by setting the `-Dapplication.configurationFile` JVM parameter when starting the application.\
 e.g. -Dapplication.configurationFile=/home/user/custom.properties
 
 Example `application.properties` file:
@@ -46,7 +46,7 @@ resolution = 1280x800:32
 framerate = 60
 ```
 
-Supported parameters:
+An overview of the supported parameters:
 
 | Key | Description | Example |
 | --- | --- | --- |
