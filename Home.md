@@ -2,7 +2,7 @@ Welcome to the Jme3-utils wiki!
 
 # Why should I use this library?
 The aim of this library is to lower the amount of boilerplate code that is needed to bootstrap a new jMonkeyEngine application.
-The library also includes some useful utils classes. More info can be found on the [javadoc.](https://randomstack.github.io/Jme3-utils/javadoc/index.html)
+The library also includes some useful utils classes to deal with Spatials, Geometries, colors, etc. More info can be found on the [javadoc.](https://randomstack.github.io/Jme3-utils/javadoc/index.html)
 
 ## Bootstrap application
 You can create a new jMonkeyEngine application by simply extending the `JmeLauncher` class and implementing the `init()` method. That's it!
