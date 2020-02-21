@@ -107,11 +107,11 @@ When starting this application you get:
 
 The startup and available settings of the application are logged, this makes debugging a lot easier:
 ```
-2019-06-05 13:01:12,504 INFO  [main] org.randomstack.jme.ApplicationSettingsFactory - Loading application settings
-2019-06-05 13:01:12,516 DEBUG [main] org.randomstack.jme.ApplicationSettingsFactory - Supported resolutions: [1440x900:32, 1152x720:32, 1024x768:32, 1024x640:32, 1280x800:32, 800x600:32, 800x500:32, 640x480:32, 720x480:32]
-2019-06-05 13:01:12,519 INFO  [main] org.randomstack.jme.ApplicationProperties - No application.configurationFile property found, loading default /application.properties
-2019-06-05 13:01:12,525 DEBUG [main] org.randomstack.jme.ApplicationSettingsFactory - Settings: {DepthBits=24, UseInput=true, FrameRate=60, MinHeight=0, DisableJoysticks=true, Title=Jme3-utils test - 0.1.0, GammaCorrection=true, SwapBuffers=true, AudioRenderer=LWJGL, Resizable=false, MinWidth=0, VSync=true, Samples=0, StencilBits=0, SettingsDialogImage=/com/jme3/app/Monkey.png, Renderer=LWJGL-OpenGL2, OpenCLPlatformChooser=com.jme3.opencl.DefaultPlatformChooser, Frequency=0, Height=800, Fullscreen=false, OpenCL=false, BitsPerPixel=32, Width=1280}
-2019-06-05 13:01:13,288 DEBUG [jME3 Main] org.randomstack.jme.ApplicationGlobals - Initializing ApplicationGlobals with TestApplication@339aca90
+2019-06-05 13:01:12,504 INFO  [main] com.rvandoosselaer.jmeutils.ApplicationSettingsFactory - Loading application settings
+2019-06-05 13:01:12,516 DEBUG [main] com.rvandoosselaer.jmeutils.ApplicationSettingsFactory - Supported resolutions: [1440x900:32, 1152x720:32, 1024x768:32, 1024x640:32, 1280x800:32, 800x600:32, 800x500:32, 640x480:32, 720x480:32]
+2019-06-05 13:01:12,519 INFO  [main] com.rvandoosselaer.jmeutils.ApplicationProperties - No application.configurationFile property found, loading default /application.properties
+2019-06-05 13:01:12,525 DEBUG [main] com.rvandoosselaer.jmeutils.ApplicationSettingsFactory - Settings: {DepthBits=24, UseInput=true, FrameRate=60, MinHeight=0, DisableJoysticks=true, Title=Jme3-utils test - 0.1.0, GammaCorrection=true, SwapBuffers=true, AudioRenderer=LWJGL, Resizable=false, MinWidth=0, VSync=true, Samples=0, StencilBits=0, SettingsDialogImage=/com/jme3/app/Monkey.png, Renderer=LWJGL-OpenGL2, OpenCLPlatformChooser=com.jme3.opencl.DefaultPlatformChooser, Frequency=0, Height=800, Fullscreen=false, OpenCL=false, BitsPerPixel=32, Width=1280}
+2019-06-05 13:01:13,288 DEBUG [jME3 Main] com.rvandoosselaer.jmeutils.ApplicationGlobals - Initializing ApplicationGlobals with TestApplication@339aca90
 My specified key: Test from properties
 ```
 
