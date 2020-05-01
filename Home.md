@@ -58,6 +58,7 @@ An overview of the supported parameters:
 | gammaCorrection | Enable or disable gamma correction. The default is set to true. | gammaCorrection = true |
 | framerate | The framerate of the application. The default is set to 60. | framerate = 60 |
 | vsync | Enable or disable vsync. The default is set to true. | vsync = false |
+| frequency | Set the frequency of the monitor. The default value is queried from the system. It's best to only use this when the system could not identify the refresh rate of the monitor. | frequency = 60 |
 | antiAliasing | Set the anti aliasing value. The value can be 0, 2, 4, 8, 16. The default is set to 0. | antiAliasing = 0 |
 | renderer | The OpenGL renderer. The value can be LWJGL-OpenGL2, LWJGL-OpenGL3, LWJGL-OpenGL33, LWJGL-OpenGL4, LWJGL-OpenGL41, LWJGL-OpenGL42, LWJGL-OpenGL43, LWJGL-OpenGL44, LWJGL-OpenGL45. The default is set to LWJGL-OpenGL2. | renderer = LWJGL-OpenGL2 |
 | fullscreen | Enable or disable fullscreen. The default is set to false. | fullscreen = false |
