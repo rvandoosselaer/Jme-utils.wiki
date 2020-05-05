@@ -33,16 +33,13 @@ e.g. -Dapplication.configurationFile=/home/user/custom.properties
 Example `application.properties` file:
 ```properties
 # name of the application
-name = My Application
-
-# version number
-version = 1.0.0
+title = My Application
 
 # Specify the resolution in the format: {width}x{height}:{depth}
 # eg. 1280x800:32
 resolution = 1280x800:32
 
-# the framerate. The default is set to 60
+# the frame rate limit
 framerate = 60
 ```
 
@@ -50,18 +47,16 @@ An overview of the supported parameters:
 
 | Key | Description | Example |
 | --- | --- | --- |
-| name | Name of the application | name = My Application |
-| version | Version of the application | version = 1.0.0 |
-| build | The build number of the application | build = 1337 |
-| title | The title of the application in the title bar. When the title isn't specified it is constructed as "name - version - build" | title = My Application
+| title | The title of the application in the title bar. | title = My Application
 | resolution | The resolution of the application in the format {width}x{height}:{depth}. The default is set to the first available HD resolution. | resolution = 1280x800:32 |
 | gammaCorrection | Enable or disable gamma correction. The default is set to true. | gammaCorrection = true |
-| framerate | The framerate of the application. The default is set to 60. | framerate = 60 |
-| vsync | Enable or disable vsync. The default is set to true. | vsync = false |
+| framerate | The framerate of the application. The default is set to -1, no frame rate limit imposed. | framerate = 60 |
+| vsync | Enable or disable vsync. The default is set to false. | vsync = true |
 | frequency | Set the frequency of the monitor. The default value is queried from the system. It's best to only use this when the system could not identify the refresh rate of the monitor. | frequency = 60 |
 | antiAliasing | Set the anti aliasing value. The value can be 0, 2, 4, 8, 16. The default is set to 0. | antiAliasing = 0 |
 | renderer | The OpenGL renderer. The value can be LWJGL-OpenGL2, LWJGL-OpenGL3, LWJGL-OpenGL33, LWJGL-OpenGL4, LWJGL-OpenGL41, LWJGL-OpenGL42, LWJGL-OpenGL43, LWJGL-OpenGL44, LWJGL-OpenGL45. The default is set to LWJGL-OpenGL2. | renderer = LWJGL-OpenGL2 |
 | fullscreen | Enable or disable fullscreen. The default is set to false. | fullscreen = false |
+| resizable | Allows the display window to be resized by dragging its edges. True to make a resizable window, false to make a fixed size window. The default is set to false. | resizable = true |
 
 Apart from the supported keys, any custom key can be added to the properties file. The values of the keys can be retrieved using the [ApplicationProperties](https://randomstack.github.io/Jme3-utils/javadoc/org/randomstack/jme/ApplicationProperties.html) class.
 
@@ -98,8 +93,7 @@ public class TestApplication extends JmeLauncher {
 
 **application.properties**:
 ```properties
-name = Jme3-utils test
-version = 0.1.0
+title = Jme3-utils test
 custom.key = Test from properties
 ```
 
